@@ -30,17 +30,14 @@ You need Python 3.9 or newer.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/car-price-predictor.git
+git clone https://github.com/sloppycodie/Used-Car-Price-Prediction-Model-Linear-Regression-.git
 cd car-price-predictor
 
 # 2. (Optional) create a virtual environment
 python -m venv .venv
 source .venv/bin/activate        # on Windows: .venv\Scripts\activate
 
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Run the app
+# 3. Run the app
 python app.py
 ```
 
